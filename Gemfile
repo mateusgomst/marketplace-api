@@ -54,10 +54,10 @@ group :development, :test do
 
   gem "rswag-specs"
 
-  gem "rubocop", "~> 1.74", require: false
+  gem "rubocop", "~> 1.75", require: false
 end
 
 group :test do
   gem "simplecov"
-  gem "rubocop", "~> 1.74", require: false
+  gem "rubocop", "~> 1.75", require: false
 end
